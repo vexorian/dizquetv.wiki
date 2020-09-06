@@ -1,4 +1,4 @@
-Welcome to the dizquetv wiki!
+Welcome to the dizquetv wiki! It's a work in progress
 
 # Setup guide
 
@@ -37,3 +37,13 @@ If you need to run dizqueTV alongside a HDHR antenna or maybe you need to have d
 * Stream doesn't load
 * Where are the logs?
 * UI Route / backend route error
+
+# Resources
+
+* Channel logo repositories
+* Filler repositories
+
+# Where to get help
+
+* Discord: https://discord.gg/U64P9MR
+* dizqueTV: Subreddit
