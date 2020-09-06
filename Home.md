@@ -1,1 +1,39 @@
 Welcome to the dizquetv wiki!
+
+# Setup guide
+
+Setting up dizqueTV, connecting it to Plex, making sure it can play videos.
+
+* [Step 1: Get dizqueTV running](https://github.com/vexorian/dizquetv/wiki/Step-1:-Get-dizqueTV-running)
+* [Step 2: Configure Plex in dizqueTV](https://github.com/vexorian/dizquetv/wiki/Step-2:-Configure-Plex-in-dizqueTV)
+* Step 3: Install and configure ffmpeg.
+* Step 4: Setup a channel.
+* Step 5: Test the channel in a local media player.
+
+# Configuring players
+
+Once you verify dizqueTV can play videos. You want to configure it in the players/devices where it is going to be used. Plex, Emby or Jellyfin can even be used to securely share your channels with friends.
+
+* Adding dizqueTV to Plex DVR (Requires Plex Pass)
+* Adding dizqueTV to Emby / Jellyfin
+* Adding dizqueTV to an IPTV player.
+* Suggestions for IPTV players in different platforms.
+
+# xTeVe
+
+If you need to run dizqueTV alongside a HDHR antenna or maybe you need to have different versions of the channels list for different users.
+
+# Tips and Tricks
+
+* Using channel tools.
+* Flex Time
+* Subtitle / Audio track selection
+* Why you might want to give dizqueTV its own Plex user.
+* Avoiding transcoding.
+* Harware encoding.
+
+# Common Issues
+
+* Stream doesn't load
+* Where are the logs?
+* UI Route / backend route error
