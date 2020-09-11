@@ -40,9 +40,11 @@ If you need to run dizqueTV alongside a HDHR antenna or maybe you need to have d
 # Resources
 
 * Channel logo repositories
- * .
+
+  * .
+
 * Filler repositories
- * .
+  * .
 
 # Where to get help
 
