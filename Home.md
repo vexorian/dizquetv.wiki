@@ -43,7 +43,10 @@ Tutorial: https://www.youtube.com/watch?v=8ex3DddEUYE
 
 # Resources
 
-* Python library: https://github.com/nwithan8/dizqueTV-python
+* Automate your channels
+
+  * Python library: https://github.com/nwithan8/dizqueTV-python
+  * Python scripts: https://github.com/nwithan8/dizqueTV-scripts
 
 * Channel logo repositories
 
