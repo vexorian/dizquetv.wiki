@@ -45,7 +45,11 @@ If you need to run dizqueTV alongside a HDHR antenna or maybe you need to have d
   * https://github.com/binarygeek119/dizquetv-open-channel-logos
 
 * Filler repositories
-  * .
+
+  * https://www.motionbolt.com/
+  * https://www.youtube.com/watch?v=KAHKP313P2I
+  * https://www.youtube.com/watch?v=eGYqkynP6Vo&list=PL5w1kEtltZ2jSdgWV8OjgKqtB2iByqsBR
+  * https://www.youtube.com/watch?v=upsZZ2s3xv8&list=PLHerjfWGX0CWsOBQGf7vlpWJdkq8MokGx
 
 # Where to get help
 
