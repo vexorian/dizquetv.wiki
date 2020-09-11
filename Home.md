@@ -13,7 +13,7 @@ Setting up dizqueTV, connecting it to Plex, making sure it can play videos.
 
 Once you verify dizqueTV can play videos. You want to configure it in the players/devices where it is going to be used. Plex, Emby or Jellyfin can even be used to securely share your channels with friends.
 
-* [Adding dizqueTV to Plex DVR (Requires Plex Pass)](Adding dizqueTV as a DVR in Plex)
+* [Adding dizqueTV to Plex DVR (Requires Plex Pass)](https://github.com/vexorian/dizquetv/wiki/Adding-dizqueTV-as-a-DVR-in-Plex)
 * Adding dizqueTV to Emby / Jellyfin
 * Adding dizqueTV to an IPTV player.
 * Suggestions for IPTV players in different platforms.
