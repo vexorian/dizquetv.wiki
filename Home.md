@@ -41,7 +41,8 @@ If you need to run dizqueTV alongside a HDHR antenna or maybe you need to have d
 
 * Channel logo repositories
 
-  * .
+  * https://pogo-online.com/dtv_assets/
+  * https://github.com/binarygeek119/dizquetv-open-channel-logos
 
 * Filler repositories
   * .
