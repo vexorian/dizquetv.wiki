@@ -9,6 +9,8 @@ Setting up dizqueTV, connecting it to Plex, making sure it can play videos.
 * [Step 3: Install and configure ffmpeg.](https://github.com/vexorian/dizquetv/wiki/Step-3:-Install-and-configure-ffmpeg.)
 * [Step 4: Setup a channel and test it in a local media player using the TV guide](https://github.com/vexorian/dizquetv/wiki/Step-4:-Setup-a-test-channel-and-test-it-in-the-TV-Guide)
 
+Tutorial: https://www.youtube.com/watch?v=wdP3TL3heJs
+
 # Configuring players
 
 Once you verify dizqueTV can play videos. You want to configure it in the players/devices where it is going to be used. Plex, Emby or Jellyfin can even be used to securely share your channels with friends.
@@ -21,6 +23,8 @@ Once you verify dizqueTV can play videos. You want to configure it in the player
 # xTeVe
 
 If you need to run dizqueTV alongside a HDHR antenna or maybe you need to have different versions of the channels list for different users.
+
+Tutorial: https://www.youtube.com/watch?v=8ex3DddEUYE
 
 # Tips and Tricks
 
@@ -38,6 +42,8 @@ If you need to run dizqueTV alongside a HDHR antenna or maybe you need to have d
 * UI Route / backend route error
 
 # Resources
+
+* Python library: https://github.com/nwithan8/dizqueTV-python
 
 * Channel logo repositories
 
