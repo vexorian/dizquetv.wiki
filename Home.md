@@ -7,8 +7,7 @@ Setting up dizqueTV, connecting it to Plex, making sure it can play videos.
 * [Step 1: Get dizqueTV running](https://github.com/vexorian/dizquetv/wiki/Step-1:-Get-dizqueTV-running)
 * [Step 2: Configure Plex in dizqueTV](https://github.com/vexorian/dizquetv/wiki/Step-2:-Configure-Plex-in-dizqueTV)
 * [Step 3: Install and configure ffmpeg.](https://github.com/vexorian/dizquetv/wiki/Step-3:-Install-and-configure-ffmpeg.)
-* Step 4: Setup a channel.
-* Step 5: Test the channel in a local media player.
+* [Step 4: Setup a channel and test it in a local media player using the TV guide](https://github.com/vexorian/dizquetv/wiki/Step-4:-Setup-a-test-channel-and-test-it-in-the-TV-Guide)
 
 # Configuring players
 
@@ -34,7 +33,7 @@ If you need to run dizqueTV alongside a HDHR antenna or maybe you need to have d
 
 # Common Issues
 
-* Stream doesn't load
+* Trouble shooting play issues
 * Where are the logs?
 * UI Route / backend route error
 
