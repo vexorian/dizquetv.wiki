@@ -9,7 +9,9 @@ Setting up dizqueTV, connecting it to Plex, making sure it can play videos.
 * [Step 3: Install and configure ffmpeg.](https://github.com/vexorian/dizquetv/wiki/Step-3:-Install-and-configure-ffmpeg.)
 * [Step 4: Setup a channel and test it in a local media player using the TV guide](https://github.com/vexorian/dizquetv/wiki/Step-4:-Setup-a-test-channel-and-test-it-in-the-TV-Guide)
 
-Tutorial: https://www.youtube.com/watch?v=wdP3TL3heJs
+# Upgrade guide
+
+* [Upgrading dizqueTV to a new version](https://github.com/vexorian/dizquetv/wiki/Upgrading-dizqueTV)
 
 # Configuring players
 
@@ -42,6 +44,10 @@ Tutorial: https://www.youtube.com/watch?v=8ex3DddEUYE
 * UI Route / backend route error _(Guide coming soon)_
 
 # Resources
+
+* Video guides
+
+  * Tutorial: https://www.youtube.com/watch?v=wdP3TL3heJs
 
 * Automate your channels
 
