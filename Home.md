@@ -16,9 +16,9 @@ Tutorial: https://www.youtube.com/watch?v=wdP3TL3heJs
 Once you verify dizqueTV can play videos. You want to configure it in the players/devices where it is going to be used. Plex, Emby or Jellyfin can even be used to securely share your channels with friends.
 
 * [Adding dizqueTV to Plex DVR (Requires Plex Pass)](https://github.com/vexorian/dizquetv/wiki/Adding-dizqueTV-as-a-DVR-in-Plex)
-* Adding dizqueTV to Emby / Jellyfin
-* Adding dizqueTV to an IPTV player.
-* Suggestions for IPTV players in different platforms.
+* Adding dizqueTV to Emby / Jellyfin _(Guide coming soon)_
+* Adding dizqueTV to an IPTV player. _(Guide coming soon)_
+* Suggestions for IPTV players in different platforms. _(Guide coming soon)_
 
 # xTeVe
 
@@ -28,18 +28,18 @@ Tutorial: https://www.youtube.com/watch?v=8ex3DddEUYE
 
 # Tips and Tricks
 
-* Using channel tools.
-* Flex Time
-* Subtitle / Audio track selection
-* Why you might want to give dizqueTV its own Plex user.
-* Avoiding transcoding.
-* Harware encoding.
+* Using channel tools. _(Guide coming soon)_
+* Flex Time _(Guide coming soon)_
+* Subtitle / Audio track selection _(Guide coming soon)_
+* Why you might want to give dizqueTV its own Plex user. _(Guide coming soon)_
+* Avoiding transcoding. _(Guide coming soon)_
+* Harware encoding. _(Guide coming soon)_
 
 # Common Issues
 
-* Trouble shooting play issues
-* Where are the logs?
-* UI Route / backend route error
+* Trouble shooting play issues _(Guide coming soon)_
+* Where are the logs? _(Guide coming soon)_
+* UI Route / backend route error _(Guide coming soon)_
 
 # Resources
 
@@ -63,4 +63,4 @@ Tutorial: https://www.youtube.com/watch?v=8ex3DddEUYE
 # Where to get help
 
 * Discord: https://discord.gg/U64P9MR
-* dizqueTV: Subreddit
+* Reddit: [/r/dizquetv](https://www.reddit.com/r/dizqueTV)
