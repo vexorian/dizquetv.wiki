@@ -39,7 +39,7 @@ Tutorial: https://www.youtube.com/watch?v=8ex3DddEUYE
 
 # Common Issues
 
-* Trouble shooting play issues _(Guide coming soon)_
+* [Playback issues](https://github.com/vexorian/dizquetv/wiki/Issues-playing-the-channels) (Video doesn't play. The Live TV session has ended, etc)
 * Where are the logs? _(Guide coming soon)_
 * UI Route / backend route error _(Guide coming soon)_
 
