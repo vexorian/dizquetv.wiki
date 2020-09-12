@@ -1,4 +1,4 @@
-## Upgrading from dizqueTV 0.0.60 ##
+## Upgrading from dizqueTV 0.0.60 or higher ##
 
 ### Not docker ###
 
@@ -6,7 +6,7 @@ dizqueTV has an automatic database migration process when upgrading versions, so
 
 * Stop dizqueTV
 * Take a backup of your .dizquetv folder.
-* Replace the executable file with the new one.
+* Replace the executable file with the new one. E.g in windows you would be replacing your old `dizquetv-win-x64.exe` with the new one you downloaded from the release page.
 * Start dizqueTV with the new executable in the same work folder as before. Depending on the version, it might need a couple of minutes to migrate the databases. It's a good idea to pay attention to the logs during this.
 
 ### Docker ###
