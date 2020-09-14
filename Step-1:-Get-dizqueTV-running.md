@@ -39,6 +39,16 @@
 docker pull vexorian/dizquetv:latest
 docker run --name dizquetv -p 8000:8000 -v ~\dizquetv-volume:/home/node/app/.dizquetv vexorian/dizquetv:latest
 ```
+* Docker Compose Example:
+```
+  dizquetv:
+    image: vexorian/dizquetv:latest
+    volumes:
+      - /your/path/here/dizquetv-volume:/home/node/app/.dizquetv
+    ports:
+      - 8000:8000
+    restart: unless-stopped
+```
 
 # Unraid
 
