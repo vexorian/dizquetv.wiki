@@ -30,8 +30,9 @@
 * https://hub.docker.com/repository/docker/vexorian/dizquetv
 * `vexorian/dizquetv:latest` for latest stable version (new features arrive after their versions have been tested and fixed)
 * `vexorian/dizquetv:edge` for latest *cutting edge* version (new features arrive more frequently)
+* `vexorian/dizquetv:development` All changes to the code arrive here often.
 * `vexorian/dizquetv:X.Y.Z` for specific version X.Y.Z
-* Add `-nvidia` to the tag name to use the nvidia version of the image. This is required if you want to use hardware encoding in docker with nvidia GPU.
+* Add `-nvidia` to the tag name to use the nvidia version of the image. This is required if you want to use hardware encoding in docker with nvidia GPU. For example, `vexorian/dizquetv:latest-nvidia` will be the latest stable version with nvidia support.
 * Always make sure to use a volume for the `/home/node/app/.dizquetv` folder. This folder holds all of the configuration and channel data and it is necessary if you want to keep the data between upgrades.
 * Example command:
 
