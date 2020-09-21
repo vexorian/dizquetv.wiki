@@ -78,7 +78,7 @@ Tutorial: https://www.youtube.com/watch?v=8ex3DddEUYE
   * [Animated Disney Commercials](https://www.youtube.com/watch?v=n4Aalfsyer0&list=PLrQuJIXyUtlBMvTLa19ZQOIwJGv2SZ4Rp)
   * [Disney Channel Commercials](https://www.youtube.com/watch?v=fNTmBW2Pj2E&list=PLEOXfxDYznc7SmWIhDjOVhSCzplSck2io)
   * [Pixar Shorts](https://www.youtube.com/watch?v=38y_1EWIE9I&list=PLlbkyhAZrBl-XJQudaCfoMsGy_Jjau6HE)
-  * [MAD TV Commercials](https://www.youtube.com/watch?v=_o03or-E6hM&list=PL23C8FBE723B2C6BF)
+  * [MAD TV Parody Commercials](https://www.youtube.com/watch?v=_o03or-E6hM&list=PL23C8FBE723B2C6BF)
   * [MAD TV Animated Commercials](https://www.youtube.com/playlist?list=PLhUnYSiS17hzU1iovOMMLGZ_W7mWHpr4G)
   * [MAD TV Spy vs Spy](https://www.youtube.com/watch?v=pJwJS4QEEas&list=PL17mZ766yGx6eN5ORBU4J4i6HyC3qi-QV)
   * [Cartoon Network Commercials](https://www.youtube.com/watch?v=gej5wHqas_0&list=PL40D884CF858B578F)
