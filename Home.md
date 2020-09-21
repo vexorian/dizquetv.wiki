@@ -61,10 +61,31 @@ Tutorial: https://www.youtube.com/watch?v=8ex3DddEUYE
 
 * Filler repositories
 
-  * https://www.motionbolt.com/
-  * https://www.youtube.com/watch?v=KAHKP313P2I
-  * https://www.youtube.com/watch?v=eGYqkynP6Vo&list=PL5w1kEtltZ2jSdgWV8OjgKqtB2iByqsBR
-  * https://www.youtube.com/watch?v=upsZZ2s3xv8&list=PLHerjfWGX0CWsOBQGf7vlpWJdkq8MokGx
+  * [Motion Backgrounds & Animated Loops](https://www.motionbolt.com/)
+  * [Countdown Timers 1](https://www.youtube.com/watch?v=KAHKP313P2I)
+  * [Countdown Timers 2](https://www.youtube.com/watch?v=eGYqkynP6Vo&list=PL5w1kEtltZ2jSdgWV8OjgKqtB2iByqsBR)
+  * [Canada Vignettes](https://www.youtube.com/watch?v=upsZZ2s3xv8&list=PLHerjfWGX0CWsOBQGf7vlpWJdkq8MokGx)
+  * [2000s Commercials](https://www.youtube.com/watch?v=eEb0cYq6dvI&list=PLNpVzr42JvwfUQtqwiHgQXHTEXkLfjFKU)
+  * [90s Commercials](https://www.youtube.com/channel/UCKw8HAgiaHsorqIHAWyipNw/playlists)
+  * [80s Toy Commercials](https://www.youtube.com/watch?v=TyPqIzXqGFY&list=PLmR8BrzFYm51ByDVTtjVsQU4DnK82TVSf)
+  * [80s PSA Commercials](https://www.youtube.com/watch?v=HwYPMpBdink&list=PLmR8BrzFYm50XJUPTjLROy-E_77FAa9_i)
+  * [80s Video Game Commercials](https://www.youtube.com/playlist?list=PLD3MboLuMLE0OVgQHoqgQhouMJAkNUGdh)
+  * [Adult Swim Song Bumps 1](https://www.youtube.com/watch?v=HS8kchdwFPM&list=PL075thqiB6t9FE4pyy-2omH_rZMVhnp77)
+  * [Adult Swim Song Bumps 2](https://www.youtube.com/watch?v=2gr2OO5PrC4&list=PLDYcf9sI88_U7QW3pgsi1yz2g6j-wAYC3)
+  * [Adult Swim Short Song Bumps](https://www.youtube.com/watch?v=1b5Ha9yCV9o&list=PL4E7CD7432E4FC56F)
+  * [Adult Swim Best of Bumps](https://www.youtube.com/watch?v=rzO9KFtpy20)
+  * [Nickelodeon Bumps](https://www.youtube.com/playlist?list=PLx7tFCwvmIXSk2Zg30SKFQVJ6OogIeUGG)
+  * [Animated Disney Commercials](https://www.youtube.com/watch?v=n4Aalfsyer0&list=PLrQuJIXyUtlBMvTLa19ZQOIwJGv2SZ4Rp)
+  * [Disney Channel Commercials](https://www.youtube.com/watch?v=fNTmBW2Pj2E&list=PLEOXfxDYznc7SmWIhDjOVhSCzplSck2io)
+  * [MAD TV Commercials](https://www.youtube.com/playlist?list=PLhUnYSiS17hzU1iovOMMLGZ_W7mWHpr4G)
+  * [Cartoon Network Commercials](https://www.youtube.com/watch?v=gej5wHqas_0&list=PL40D884CF858B578F)
+  * [Kids WB Bumps](https://www.youtube.com/watch?v=f4I5zmLX1wA&list=PLESDrGLwFOLXoWkFuG0QKLtgsSAEhaWXc)
+  * [BBC Funnies](https://www.youtube.com/playlist?list=PL5Ml0KlT5dcma-iHx9oEGUsCWqYz0T_tZ)
+  * [Saturday Night Live Parody Commercials](https://www.youtube.com/watch?v=g0sjRG34DlA&list=PLdm21oQn0nTWKU-eQEPKlFVs1Ts_RdG3k)
+  * [Veridian Dynamics Parody Commercials](https://www.youtube.com/watch?v=bpUPW4FL6Mo&list=PLFA32C1347789C3D0)
+  * [Drive-in Intermission Ads](https://www.youtube.com/watch?v=rVRsawpf94Y&list=PLDNJRIBXF0FOEDWHfkExKHFaztQrof6aE)
+  * [Toonami Anime Commercials](https://www.youtube.com/watch?v=8HvgwwggFEs&list=PL2B89CB3A409C51B8)
+
 
 # Where to get help
 
