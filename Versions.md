@@ -1,5 +1,3 @@
-# Versions page
-
 # Stable
 
 Stable versions are recommended. dizqueTV's development model is  to release early and often, but the pace of the addition of these features might be problematic for those who want to avoid receiving new bugs when updating. Or who want to use external tools like the python library.
