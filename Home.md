@@ -67,6 +67,7 @@ Tutorial: https://www.youtube.com/watch?v=8ex3DddEUYE
   * [Canada Vignettes](https://www.youtube.com/watch?v=upsZZ2s3xv8&list=PLHerjfWGX0CWsOBQGf7vlpWJdkq8MokGx)
   * [2000s Commercials](https://www.youtube.com/watch?v=eEb0cYq6dvI&list=PLNpVzr42JvwfUQtqwiHgQXHTEXkLfjFKU)
   * [90s Commercials](https://www.youtube.com/channel/UCKw8HAgiaHsorqIHAWyipNw/playlists)
+  * [80s Commercials](https://www.youtube.com/playlist?list=PLJEb1IVKTmCXePGUsLUfl98uhJmDXXMGf)
   * [80s Toy Commercials](https://www.youtube.com/watch?v=TyPqIzXqGFY&list=PLmR8BrzFYm51ByDVTtjVsQU4DnK82TVSf)
   * [80s PSA Commercials](https://www.youtube.com/watch?v=HwYPMpBdink&list=PLmR8BrzFYm50XJUPTjLROy-E_77FAa9_i)
   * [80s Video Game Commercials](https://www.youtube.com/playlist?list=PLD3MboLuMLE0OVgQHoqgQhouMJAkNUGdh)
