@@ -41,13 +41,18 @@ Tutorial: https://www.youtube.com/watch?v=8ex3DddEUYE
 
 These are frequent "How can I do XXXX kind of channel?" questions that arise.
 
-* Music Video Channel Recipe
+* [Music Video Channel Recipe](https://github.com/vexorian/dizquetv/wiki/Music-Video-Channel-Recipe)
 
 # Common Issues
 
 * [Playback issues](https://github.com/vexorian/dizquetv/wiki/Issues-playing-the-channels) (Video doesn't play. The Live TV session has ended, etc)
 * Where are the logs? _(Guide coming soon)_
 * UI Route / backend route error _(Guide coming soon)_
+
+# Where to get help
+
+* Discord: https://discord.gg/U64P9MR
+* Reddit: [/r/dizquetv](https://www.reddit.com/r/dizqueTV)
 
 # Resources
 
@@ -97,7 +102,3 @@ These are frequent "How can I do XXXX kind of channel?" questions that arise.
   * [Toonami Anime Commercials](https://www.youtube.com/watch?v=8HvgwwggFEs&list=PL2B89CB3A409C51B8)
 
 
-# Where to get help
-
-* Discord: https://discord.gg/U64P9MR
-* Reddit: [/r/dizquetv](https://www.reddit.com/r/dizqueTV)
