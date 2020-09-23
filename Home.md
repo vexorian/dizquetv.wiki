@@ -37,6 +37,12 @@ Tutorial: https://www.youtube.com/watch?v=8ex3DddEUYE
 * Avoiding transcoding. _(Guide coming soon)_
 * Harware encoding. _(Guide coming soon)_
 
+## Channel Recipes
+
+These are frequent "How can I do XXXX kind of channel?" questions that arise.
+
+* Music Video Channel Recipe
+
 # Common Issues
 
 * [Playback issues](https://github.com/vexorian/dizquetv/wiki/Issues-playing-the-channels) (Video doesn't play. The Live TV session has ended, etc)
