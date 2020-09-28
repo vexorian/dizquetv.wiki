@@ -46,6 +46,7 @@ These are frequent "How can I do XXXX kind of channel?" questions that arise.
 # Common Issues
 
 * [Playback issues](https://github.com/vexorian/dizquetv/wiki/Issues-playing-the-channels) (Video doesn't play. The Live TV session has ended, etc)
+* [Stream always cuts off after the same number of minutes](https://github.com/vexorian/dizquetv/wiki/Stream-always-cuts-off-after-the-same-number-of-minutes)
 * Where are the logs? _(Guide coming soon)_
 * UI Route / backend route error _(Guide coming soon)_
 
