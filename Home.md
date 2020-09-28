@@ -42,6 +42,7 @@ Tutorial: https://www.youtube.com/watch?v=8ex3DddEUYE
 These are frequent "How can I do XXXX kind of channel?" questions that arise.
 
 * [Music Video Channel Recipe](https://github.com/vexorian/dizquetv/wiki/Music-Video-Channel-Recipe)
+* [Channel that plays TV shows during the day, but always plays a different movie at 19:00](https://github.com/vexorian/dizquetv/wiki/Channel-that-plays-TV-shows-during-the-day-and-movies-always-at-19:00)
 
 # Common Issues
 
