@@ -4,6 +4,7 @@ Welcome to the dizquetv wiki! It's a work in progress
 
 Setting up dizqueTV, connecting it to Plex, making sure it can play videos.
 
+* [Step 0: Pick a version to setup](https://github.com/vexorian/dizquetv/wiki/Versions)
 * [Step 1: Get dizqueTV running](https://github.com/vexorian/dizquetv/wiki/Step-1:-Get-dizqueTV-running)
 * [Step 2: Configure Plex in dizqueTV](https://github.com/vexorian/dizquetv/wiki/Step-2:-Configure-Plex-in-dizqueTV)
 * [Step 3: Install and configure ffmpeg.](https://github.com/vexorian/dizquetv/wiki/Step-3:-Install-and-configure-ffmpeg.)
