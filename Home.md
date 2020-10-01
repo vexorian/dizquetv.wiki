@@ -29,6 +29,10 @@ If you need to run dizqueTV alongside a HDHR antenna or maybe you need to have d
 
 Tutorial: https://www.youtube.com/watch?v=8ex3DddEUYE
 
+# Sharing dizqueTV channels
+
+Is possible but you should understand the caveats: https://github.com/vexorian/dizquetv/wiki/Notes-regarding-sharing-the-IPTV-stream-with-remote-computers
+
 # Tips and Tricks
 
 * Using channel tools. _(Guide coming soon)_
