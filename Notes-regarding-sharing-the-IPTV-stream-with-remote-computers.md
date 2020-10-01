@@ -2,11 +2,11 @@ It's currently not a recommended use case, at least not out of the box to open d
 
 So.. since we should not open the dizquetv port to the outside world, how can we share the TV channels remotely? There are workarounds, but keep in mind, the risks are quite significant so you really should know what you are doing before attempting this. 
 
-##Plex / emby / jellyfin
+## Plex / emby / jellyfin
 
 One way is to setup plex/emby/jellyfin 's Live TV support in the same server where dizquetv is running. You only need to open the dizquetv port to plex. Plex will download the video stream and then the video is shared through plex to other computers.
 
-##xTeVe
+## xTeVe
 
 If you want to share dizqueTV's IPTV streams, it is technically possible to do it securely with xTeVe. But it requires server work and there's a caveat.
 
