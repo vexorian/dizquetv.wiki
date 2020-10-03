@@ -22,8 +22,15 @@
 
 # Mac OS/X
 
-* Someone please help with detailed instructions here. The process is similar to Linux/windows - Download the executable, run it. Etc.
-
+* Go to the [release](https://github.com/vexorian/dizquetv/releases) page for the version you want.
+* Download the file dizquetv-macos-x64
+* Create a folder for dizquetv
+* Copy dizquetv-macos-x64 there.
+* It is necessary to add the executable permission. To do this cd to the folder with dizquetv-macos-x64 in. In terminal type `chmod 755 ./dizquetv-macos-x64` to turn it into an executable.
+* run ./dizquetv-linux-x64 (by typing `sudo ./dizquetv-macos-x64` in terminal)
+* Verify that a sub-folder called .dizquetv is created. This folder holds all your configuration and channels, so treat it with care.
+	* To show hidden files in terminal type `defaults write com.apple.Finder AppleShowAllFiles true` to show them and `defaults write com.apple.Finder AppleShowAllFiles false` to hide them (if on Catalina you can use the key command Command+Shift+Dot to toggle hidden files). The hidden .dizquetv folder will be in the same folder you moved dizquetv-macos-x64 to.
+* Open http://XXX-YYY-ZZZ-WWW:8000 in your web browser, where XXX-YYY-ZZZ-WWW is the IP of the machine you installed disqueTV on. dizqueTV Web UI should load.
 
 # Docker
 
