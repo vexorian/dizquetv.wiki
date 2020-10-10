@@ -2,7 +2,7 @@
 
 Stable versions are recommended. dizqueTV's development model is  to release early and often, but the pace of the addition of these features might be problematic for those who want to avoid receiving new bugs when updating. Or who want to use external tools like the python library.
 
- * Latest stable version: [1.1.2](https://github.com/vexorian/dizquetv/releases/tag/1.0.2)
+ * Latest stable version: [1.1.2](https://github.com/vexorian/dizquetv/releases/tag/1.1.2)
  * Docker hub: `vexorian/dizquetv:latest` (for automatic updates) or `vexorian/dizquetv:1.1.2` (to stay in that version)
 
 # Edge
