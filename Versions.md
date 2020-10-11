@@ -9,7 +9,7 @@ Stable versions are recommended. dizqueTV's development model is  to release ear
 
 Edge versions are used to test the latest features. 
 
- * Latest edge version: [1.2.1](https://github.com/vexorian/dizquetv/releases/tag/1.2.0)
+ * Latest edge version: [1.2.0](https://github.com/vexorian/dizquetv/releases/tag/1.2.0)
  * Docker hub: `vexorian/dizquetv:edge` (for automatic updates) or `vexorian/dizquetv:1.2.0`  (to stay in that version)
 
 # Development
