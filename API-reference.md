@@ -1,4 +1,4 @@
-* POST /api/channel-tools/time-slots
+## POST /api/channel-tools/time-slots
 
 ```
 {
