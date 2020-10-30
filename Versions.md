@@ -2,8 +2,8 @@
 
 Stable versions are recommended. It takes more time for the stable branch to receive features, but it will receive them after they've been tested quite a bit by the community.
 
- * Latest stable version: [1.1.2](https://github.com/vexorian/dizquetv/releases/tag/1.1.2)
- * Docker hub: `vexorian/dizquetv:latest` (for automatic updates) or `vexorian/dizquetv:1.1.2` (to stay in that version)
+ * Latest stable version: [1.1.3](https://github.com/vexorian/dizquetv/releases/tag/1.1.3)
+ * Docker hub: `vexorian/dizquetv:latest` (for automatic updates) or `vexorian/dizquetv:1.1.3` (to stay in that version)
 
 # Edge
 
