@@ -69,7 +69,7 @@ These are frequent "How can I do XXXX kind of channel?" questions that arise.
 
 * Automate your channels
 
-  * Python library: https://github.com/nwithan8/dizqueTV-python
+  * Python library: https://pypi.org/project/dizqueTV/
   * Python scripts: https://github.com/nwithan8/dizqueTV-scripts
   * Demo of scripts: https://www.youtube.com/playlist?list=PLeLjnL2UNyZE70a9TgRZYlgSnWvab1-tW
 
