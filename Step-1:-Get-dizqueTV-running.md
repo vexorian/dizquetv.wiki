@@ -1,12 +1,12 @@
 # Windows
 
 * Go to the [release](https://github.com/vexorian/dizquetv/releases) page for the version you want.
-* Download the file `dizquetv-win-x64.exe` (or `dizquetv-win-x86.exe` if your OS is 32 bits).
-* Create a folder for dizquetv
-* Copy `dizquetv-win-x64.exe` there.
-* Open a cmd window, cd to that folder and run ./dizquetv-win-x64.exe
-* Verify that a sub-folder called .dizquetv is created . This folder holds all your configuration and channels, so treat it with care.
-* Open http://XXX-YYY-ZZZ-WWW:8000 in your web browser, where XXX-YYY-ZZZ-WWW is your ip. dizqueTV Web UI should load.
+* Download the file `dizquetv-win-x64.exe` (or `dizquetv-win-x86.exe` if using Windows 32-bit).
+* Create a folder for dizquetv.
+* Copy `dizquetv-win-x64.exe` into the folder.
+* Open a CMD window, CD to the folder, and run `dizquetv-win-x64.exe --port 8000 --database .dizquetv`. You may want to create a BAT/CMD/PS1 with the command so you can run it easier later.
+* Verify that a subfolder called .dizquetv is created. This folder holds all of your configuration and channels so treat it with care.
+* Open http://XXX-YYY-ZZZ-WWW:8000 in your web browser, where XXX-YYY-ZZZ-WWW is your IP Address. dizqueTV Web UI should load.
 
 # Linux
 
