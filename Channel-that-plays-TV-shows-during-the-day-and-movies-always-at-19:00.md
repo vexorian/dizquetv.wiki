@@ -13,7 +13,7 @@ Let's say you want to make a channel that plays TV shows during the day, but has
 
 In the real channel, you want to add the TV show. Select the shuffling, padding and all of the options you'd normally want to use in a normal "TV Show channel". 
 
-But the trick is to use the "Channel at night" tool. Select 19:00 as the start time and let's say 22:00 as the end time. And make it redirect to channel 9901 (The dummy channel we creates). This means that the channel will redirect to the dummy channel from 19:00 to 22:00. All the existing programming will be automatically modified to accommodate this new rule.
+But the trick is to use the "Channel at night" tool. Select 19:00 as the start time and let's say 22:00 as the end time. And make it redirect to channel 9901 (The dummy channel we created). This means that the channel will redirect to the dummy channel from 19:00 to 22:00. All the existing programming will be automatically modified to accommodate this new rule.
 
 
 
