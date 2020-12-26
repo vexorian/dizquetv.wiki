@@ -100,7 +100,7 @@ npm start
 
 ## Open dizqueTV
 
-After  `npm start`  you should be able to open the dizqueTV web UI by using "IP:8000" in a web browser, where IP is the pi's IP. After this you can configure dizqueTV as usual.
+After  `npm start`  you should be able to open the dizqueTV web UI by using "IP:8000" in a web browser, where IP is the pi's IP. After this you can configure dizqueTV as usual. Make sure to change the ffmpeg location in the web UI to `/usr/local/bin/ffmpeg`
 
 
 # Docker
