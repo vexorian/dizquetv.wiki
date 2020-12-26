@@ -10,6 +10,10 @@ Setting up dizqueTV, connecting it to Plex, making sure it can play videos.
 * [Step 3: Install and configure ffmpeg.](https://github.com/vexorian/dizquetv/wiki/Step-3:-Install-and-configure-ffmpeg.)
 * [Step 4: Setup a channel and test it in a local media player using the TV guide](https://github.com/vexorian/dizquetv/wiki/Step-4:-Setup-a-test-channel-and-test-it-in-the-TV-Guide)
 
+## Specific guides
+
+* [Raspberry Pi guide](https://github.com/vexorian/dizquetv/wiki/Raspberry-guide)
+
 # Upgrade guide
 
 * [Upgrading dizqueTV to a new version](https://github.com/vexorian/dizquetv/wiki/Upgrading-dizqueTV)
