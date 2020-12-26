@@ -111,7 +111,7 @@ Docker images for raspberry PI (or rather ARM architecture) are not currently av
 
 If you disable ffmpeg features, dizquetv shouldn't have trouble with even 1080p video or perhaps 4K in the pi. But without ffmpeg normalization, the stream would break when switching between videos change. To avoid those issues we would need to do the transcoding in the pi.
 
-## Raspberry 4B with 4G:
+## Raspberry 4B (4GB of RAM though that probably doesn't matter that much):
 
 In this pi I was able to get a  640x360 resolution stream to work just fine. The only changes were to increase the number of ffmpeg threads to 5 (Don't ask me why this improves performance on a 4 threads device, I guess it's because ffmpeg has more time to decode while waiting for network) and the vide bitrate to 1000.
 
