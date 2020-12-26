@@ -105,7 +105,7 @@ After  `npm start`  you should be able to open the dizqueTV web UI by using "IP:
 
 # Docker
 
-Docker images for raspberry PI are not currently available , but we'll hopefully have some eventually.
+Docker images for raspberry PI (or rather ARM architecture) are not currently available , but we'll hopefully have some eventually.
 
 # Tested configurations
 
