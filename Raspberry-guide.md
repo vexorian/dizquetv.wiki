@@ -1,6 +1,6 @@
 # Temper your expectations
 
-dizqueTV with ffmpeg transcoding can be pretty expensive. So running dizqueTV in the PI might mean a reduction in the final picture quality in comparison to running it on a beefier computer. Of course, if you configure dizqueTV to fully direct play, this wouldn't be an issue, but disabling ffmpeg normalization comes with its own drawbacks.
+dizqueTV with ffmpeg transcoding can be pretty expensive. So running dizqueTV in the Pi might mean a reduction in the final picture quality in comparison to running it on a beefier computer. Of course, if you configure dizqueTV to fully direct play, this wouldn't be an issue, but disabling ffmpeg normalization comes with its own drawbacks.
 
 # Compiling from source
 
@@ -67,7 +67,7 @@ You can save some storage space by deleting the `~/ffmpeg` that was storing the 
 
 ## dizqueTV with node
 
-* Install nodejs and npm. Recommended version is 12.18 , just because that's the version where dizqueTV is being tested. Higher versions may work but not tested. Installing a specific nodejs version in your raspberry PI (or any linux environment) is a task on itself that's outside the scope of this write up, but you can read guides [such as this one](https://www.instructables.com/Install-Nodejs-and-Npm-on-Raspberry-Pi/) on the matter. You'll need the right nodejs build for your architecture (uname -m to know your current OS' architecture)
+* Install nodejs and npm. Recommended version is 12.18 , just because that's the version where dizqueTV is being tested. Higher versions may work but not tested. Installing a specific nodejs version in your raspberry Pi (or any linux environment) is a task on itself that's outside the scope of this write up, but you can read guides [such as this one](https://www.instructables.com/Install-Nodejs-and-Npm-on-Raspberry-Pi/) on the matter. You'll need the right nodejs build for your architecture (uname -m to know your current OS' architecture)
 
 * Now you can install from source. Download the tar.gz from the dizquetv release you want to install or clone the git repository using git. This is for version 1.2.2:
 
@@ -105,7 +105,7 @@ After  `npm start`  you should be able to open the dizqueTV web UI by using "IP:
 
 # Docker
 
-Docker images for raspberry PI (or rather ARM architecture) are not currently available , but we'll hopefully have some eventually.
+Docker images for raspberry Pi (or rather ARM architecture) are not currently available , but we'll hopefully have some eventually.
 
 # Tested configurations
 
@@ -115,7 +115,7 @@ If you disable ffmpeg features, dizquetv shouldn't have trouble with even 1080p 
 
 In this pi I was able to get a  640x360 resolution stream to work just fine. The only changes were to increase the number of ffmpeg threads to 5 (Don't ask me why this improves performance on a 4 threads device, I guess it's because ffmpeg has more time to decode while waiting for network) and the vide bitrate to 1000.
 
-It's possible 720p is possible by tweaking the settings further, but I figure that proper-quality 360p is better than low-quality 720p.
+720p might be possible by tweaking the settings further, but I figure that proper-quality 360p is better than low-quality 720p.
 
 
 
