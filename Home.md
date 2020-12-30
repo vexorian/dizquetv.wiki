@@ -57,7 +57,7 @@ These are frequent "How can I do XXXX kind of channel?" questions that arise.
 
 * [Playback issues](https://github.com/vexorian/dizquetv/wiki/Issues-playing-the-channels) (Video doesn't play. The Live TV session has ended, etc)
 * [Stream always freezes or stops after 45, 60 , 90 minutes of playback](https://github.com/vexorian/dizquetv/wiki/Stream-always-cuts-off-after-the-same-number-of-minutes)
-* [Plex Loses Non-dizqueTV Channel Mappings](https://github.com/vexorian/dizquetv/wiki/Plex-Loses-Non-dizqueTV-Channel-Mappings)
+* [Plex loses non-dizqueTV channel mappings](https://github.com/vexorian/dizquetv/wiki/Plex-Loses-Non-dizqueTV-Channel-Mappings)
 * Where are the logs? _(Guide coming soon)_
 * UI Route / backend route error _(Guide coming soon)_
 
