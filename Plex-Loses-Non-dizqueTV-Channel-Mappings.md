@@ -7,7 +7,8 @@
 5.  Click Close.
 6.  Click Update.
 
-If running a Docker container, you may need to instead:
+### If running a Docker container, you may need to instead:
+
 1.  Stop the Docker container.
 2.  Edit ```plex-servers.json```.
 3.  Change ```"arChannels":true``` to ```"arChannels":false```.
