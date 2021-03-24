@@ -20,6 +20,8 @@
   * In Unix systems, folders that start with . are considered hidden, so you might need to make hidden files visible.
 * Open http://XXX-YYY-ZZZ-WWW:8000 in your web browser, where XXX-YYY-ZZZ-WWW is your ip. dizqueTV Web UI should load.
 
+  * Eventually, you might want to [setup dizquetv a service](https://github.com/vexorian/dizquetv/wiki/Configure--dizqueTV-service-in-Linux-(SystemD)) so that it starts automatically and it restarts in case of a failure.
+
 # Mac OS/X
 
 * Go to the [release](https://github.com/vexorian/dizquetv/releases) page for the version you want.
