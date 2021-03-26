@@ -21,7 +21,7 @@ Description=Dizquetv
 [Service]
 Type=simple
 RemainAfterExit=false
-ExecStart=/usr/bin/dizquetv.sh
+ExecStart=bash /usr/bin/dizquetv.sh
 Restart=always
 RestartSec=3
 
