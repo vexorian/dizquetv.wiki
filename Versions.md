@@ -17,6 +17,6 @@ The Edge version branch receives features much sooner than the Stable branch. Bu
 
 The development versions are for those who want to help us test stuff before it becomes an official version.
 
- * No prebuilt-executables, you'll have to build from source using the contents of the [dev/1.3.x](https://github.com/vexorian/dizquetv/tree/dev/1.3.x) git branch.
+ * No prebuilt-executables, you'll have to build from source using the contents of the [dev/1.4.x](https://github.com/vexorian/dizquetv/tree/dev/1.4.x) git branch.
  * Docker hub: `vexorian/dizquetv:development` (for automatic updates)
 
