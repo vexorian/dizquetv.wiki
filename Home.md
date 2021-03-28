@@ -83,6 +83,9 @@ These are frequent "How can I do XXXX kind of channel?" questions that arise.
   * https://pogo-online.com/dtv_assets/
   * https://github.com/binarygeek119/dizquetv-open-channel-logos
 
+* Web UI themes
+   
+
 * Filler repositories
 
   * [Motion Backgrounds & Animated Loops](https://www.motionbolt.com/)
