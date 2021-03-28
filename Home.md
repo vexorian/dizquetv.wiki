@@ -84,6 +84,8 @@ These are frequent "How can I do XXXX kind of channel?" questions that arise.
   * https://github.com/binarygeek119/dizquetv-open-channel-logos
 
 * Web UI themes
+
+  * [Sky guide-like  Theme by Allanbuzzy](https://github.com/vexorian/dizquetv/wiki/%22sky-guide%22-Theme-by-Allanbuzzy)
    
 
 * Filler repositories
