@@ -39,6 +39,7 @@ Is possible but you should understand the caveats: https://github.com/vexorian/d
 
 # Tips and Tricks
 
+* [Flex 101](https://github.com/vexorian/dizquetv/wiki/Flex-101) - You may see the word 'Flex' a lot in the UI, what is it and why would you want to use it?
 * Using channel tools. _(Guide coming soon)_
 * Flex Time _(Guide coming soon)_
 * Subtitle / Audio track selection _(Guide coming soon)_
