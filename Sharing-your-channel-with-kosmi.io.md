@@ -10,7 +10,7 @@ ffmpeg -f concat -safe 0 -i http://192.168.0.10:8000/playlist?channel=14  -f hls
 ```
 * Replace 14 with your channel's number
 * my-folder is some folder that's used by your web server.
-* You'd likely also want to change the codecs to something like libxh264 and aac so that the stream works in a web browser.
+* You'd likely also want to enable normalization and change the codecs in ffmpeg tab to something like libxh264 and ac3 so that the stream works in a web browser.
 
 **Step 2 : Testing your stream.**
 
