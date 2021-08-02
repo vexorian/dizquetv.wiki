@@ -37,6 +37,8 @@ Tutorial: https://www.youtube.com/watch?v=8ex3DddEUYE
 
 Is possible but you should understand the caveats: https://github.com/vexorian/dizquetv/wiki/Notes-regarding-sharing-the-IPTV-stream-with-remote-computers
 
+You can also use something like kosmi.io:  https://github.com/vexorian/dizquetv/wiki/Sharing-your-channel-with-kosmi.io
+
 # Tips and Tricks
 
 * [Flex 101](https://github.com/vexorian/dizquetv/wiki/Flex-101) - You may see the word 'Flex' a lot in the UI, what is it and why would you want to use it?
