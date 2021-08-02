@@ -6,11 +6,20 @@ https://kosmi.io/ is a site that allows you to create chat rooms where you can w
 **Step 1 : Generating a HLS stream from a channel**
 
 ```
-ffmpeg -f concat -safe 0 -i http://192.168.0.10:8000/playlist?channel=14  -f hls my-folder/my-channel.m3u8
+ffmpeg -f concat -safe 0 -i http://192.168.0.10:8000/playlist?channel=14 -vcodec copy -f hls my-folder/my-channel.m3u8
 ```
 * Replace 14 with your channel's number
 * my-folder is some folder that's used by your web server.
 * You'd likely also want to enable normalization and change the codecs in ffmpeg tab to something like libxh264 and ac3 so that the stream works in a web browser.
+
+Some details of what this ffmpeg command is doing:
+
+* `-f concat`, means that its job will be to join together the videos in the playlist as a single stream. This is basically what dizquetv does normally, the difference is that dizquetv's concat call uses the ts format instead of hls.
+* `-safe 0` disables the file name protections, since the file is actually a call to http, you need to do this.
+* `-i http://192.168.0.10:8000/playlist?channel=14` tells ffmpeg to read the playlist from the channel's playlist endpoint, this playlist is normally used by dizquetv to generate a sequence of 100 videos to play for that channel
+* `-vcodec copy` tells ffmpeg to copy the codec instead of transcoding, the contents of playlist endpoint will already do the transcoding as determined by the ffmpeg tab in the dizqueTV settings.
+* `-f hls` : Tells ffmpeg that the output format will be HLS. HLS stream format is very popular and a site like Kosmi probably requires it.
+* `my-folder/my-channel.m3u8` is the path where to save the m3u8 file. Note that `my-folder/` will start getting full of files , the HLS "fragments" for the stream.
 
 **Step 2 : Testing your stream.**
 
