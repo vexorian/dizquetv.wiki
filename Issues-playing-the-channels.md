@@ -5,7 +5,7 @@ Basically, something is not working correctly and thus dizquetv is not able to p
 * dizqueTV's connection where it downloads videos from Plex. Usually if the backend route shows up as Ok in dizqueTV's Plex settings tab, this is not the case.
 * Plex not being able to find the video for some reason. If this was the case, the video would also be unplayable in Plex.
 * Issues when transcoding the video in dizquetv's side
-  * Initially, try finding the item in Plex (the movie/episode that dizqueTV is trying to play) and, under the 3-dot-menu, click `Analyze`
+  * Initially, try finding the item in Plex (the movie/episode that dizqueTV is trying to play) and, under the 3-dot-menu, click `Analyze`. After that, try stopping & starting the dizqueTV channel to see if that fixes the problem.
   * For further debugging, try enabling ffmpeg logging in the FFMPEG settings tab and pay attention to dizqueTV's logs when attempting to play the video. If you need help interpreting the logs, try getting help at the discord or at the subreddit.
 
 ```
