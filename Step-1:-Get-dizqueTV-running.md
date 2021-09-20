@@ -76,6 +76,8 @@ Make sure you have the Unraid Nvidia plugin installed and change your video enco
 
 # Build from source
 
+**Note**: dizqueTV requires NodeJS 12 or greater.
+
 ```
 git clone https://github.com/vexorian/dizquetv
 cd dizquetv
