@@ -63,6 +63,20 @@ docker run --name dizquetv -p 8000:8000 -v ~\dizquetv-volume:/home/node/app/.diz
     restart: unless-stopped
 ```
 
+* Portainer stack Example:
+```
+version: '3.3'
+services:
+    dizquetv:
+        image: vexorian/dizquetv:latest
+        container_name: dizquetv
+        restart: unless-stopped
+        ports:
+            - 8000:8000
+        volumes:
+            - /your/path/here/dizquetv-volume:/home/node/app/.dizquetv
+```
+
 # Unraid
 
 Add
