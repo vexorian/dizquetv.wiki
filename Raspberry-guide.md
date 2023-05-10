@@ -96,7 +96,7 @@ npm run build
 npm start
 ```
 
-* You will also need to install a proper ffmpeg version (guide on how to do this on a raspberry this coming soon)
+* You will also need to install a proper [ffmpeg version](#ffmpeg).
 
 ## Open dizqueTV
 
