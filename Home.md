@@ -31,7 +31,7 @@ Once you verify dizqueTV can play videos. You want to configure it in the player
 
 If you need to run dizqueTV alongside a HDHR antenna or maybe you need to have different versions of the channels list for different users.
 
-Tutorial: https://www.youtube.com/watch?v=8ex3DddEUYE
+Tutorial: ~~https://www.youtube.com/watch?v=8ex3DddEUYE~~ (YouTube removed this video)
 
 # Sharing dizqueTV channels
 
