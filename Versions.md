@@ -9,7 +9,7 @@ Stable versions are recommended. It takes more time for the stable branch to rec
 
 The Edge version branch receives features much sooner than the Stable branch. But they didn't go through as much testing as the features in the stable version. They may also not be fully supported yet by the python automation library. 
 
- * Latest edge version: [1.5.0](https://github.com/vexorian/dizquetv/releases/tag/1.5.2)
+ * Latest edge version: [1.5.2](https://github.com/vexorian/dizquetv/releases/tag/1.5.2)
  * Docker hub: `vexorian/dizquetv:edge` (for automatic updates) or `vexorian/dizquetv:1.5.2`  (to stay in that version)
 
 (At the moment, stable and edge versions are the same, but when a new feature arrives and needs to be tested, edge will receive it first)
