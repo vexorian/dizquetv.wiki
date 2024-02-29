@@ -1,18 +1,6 @@
 This configures dizqueTV as a service that starts automatically on boot and restarts when it crashes.
 
-First save file `/usr/bin/dizquetv.sh`
-
-```
-#!/usr/bin/bash
-cd (dizquetv folder)
-./dizquetv-linux-x64 --port 8000 --db ./dizquetv
-```
-
-Set the executable permission
-
-`sudo chmod +rx+rx+rx /usr/bin/dizquetv.sh`
-
-Set the file /etc/systemd/system/dizquetv.service
+Create the file /etc/systemd/system/dizquetv.service
 
 ```
 [Unit]
@@ -21,7 +9,8 @@ Description=Dizquetv
 [Service]
 Type=simple
 RemainAfterExit=false
-ExecStart=bash /usr/bin/dizquetv.sh
+WorkingDirectory=/path/to/dizquetv
+ExecStart=/path/to/dizquetv/dizquetv-linux-x64 --port 8000 --db ./dizquetv
 Restart=always
 RestartSec=3
 
@@ -51,7 +40,7 @@ sudo service dizquetv start
 Stop service
 
 ```
-sudo service dizquetv start
+sudo service dizquetv stop
 ```
 
 Read logs
