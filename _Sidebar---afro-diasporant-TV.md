@@ -1,1 +1,1 @@
-channel diasporant.TV
+channel afro diasporant
