@@ -89,6 +89,7 @@ These are frequent "How can I do XXXX kind of channel?" questions that arise.
 * Web UI themes
 
   * [Sky guide-like  Theme by Allanbuzzy](https://github.com/vexorian/dizquetv/wiki/%22sky-guide%22-Theme-by-Allanbuzzy)
+  * ["Coral Night" Theme by JimnyCricket](https://github.com/vexorian/dizquetv/wiki/%22Coral-Night%22-Theme-by-JimnyCricket)
    
 
 * Filler repositories
