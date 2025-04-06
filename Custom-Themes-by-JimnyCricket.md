@@ -1,4 +1,13 @@
-Coral Night:
+# Custom Themes:
+
+* [Coral Night](#coral-night)
+* [Emerald Signal](#emerald-signal)
+* [Orange Static](#orange-static)
+
+---
+
+## Coral Night:
+To use this theme, copy and paste the code below into your `custom.css` file.
 
 ```
 /*******************************************
@@ -102,7 +111,8 @@ a:hover {
 
 ```
 
-Emerald Signal:
+## Emerald Signal:
+To use this theme, copy and paste the code below into your `custom.css` file.
 
 ```
 /*******************************************
@@ -206,7 +216,8 @@ a:hover {
 
 ```
 
-Orange Static:
+## Orange Static:
+To use this theme, copy and paste the code below into your `custom.css` file.
 
 ```
 /*******************************************
