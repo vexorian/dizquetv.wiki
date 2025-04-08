@@ -64,11 +64,11 @@ th {
 
 a,
 label {
-    color: #ffffff;
+    color: var(--color-accent);
 }
 
 a:hover {
-    color: var(--color-accent);
+    color: var(--color-accent-dark);
 }
 
 .card-link {
@@ -170,11 +170,11 @@ th {
 
 a,
 label {
-    color: #ffffff;
+    color: var(--color-accent);
 }
 
 a:hover {
-    color: var(--color-accent);
+    color: var(--color-accent-dark);
 }
 
 .card-link {
@@ -276,11 +276,11 @@ th {
 
 a,
 label {
-    color: #ffffff;
+    color: var(--color-accent);
 }
 
 a:hover {
-    color: var(--color-accent);
+    color: var(--color-accent-dark);
 }
 
 .card-link {
