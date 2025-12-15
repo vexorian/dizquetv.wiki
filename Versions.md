@@ -9,16 +9,17 @@ Stable versions are recommended. It takes more time for the stable branch to rec
 
 The Edge version branch receives features much sooner than the Stable branch. But they didn't go through as much testing as the features in the stable version. They may also not be fully supported yet by the python automation library. 
 
- * Latest edge version: [1.6.0](https://github.com/vexorian/dizquetv/releases/tag/1.6.0)
- * Docker hub: `vexorian/dizquetv:edge` (for automatic updates) or `vexorian/dizquetv:1.6.0`  (to stay in that version)
-
-(At the moment, stable and edge versions are the same, but when a new feature arrives and needs to be tested, edge will receive it first)
+ * Latest edge version: [1.7.0](https://github.com/vexorian/dizquetv/releases/tag/1.7.0)
+ * Docker hub: `vexorian/dizquetv:edge` (for automatic updates) or `vexorian/dizquetv:1.7.0`  (to stay in that version)
 
 # Development
 
-The development versions are for those who want to help us test stuff before it becomes an official version.
+The development versions are for those who wish to test modifications before they are included in official releases.
 
- * Development branch: Branch `dev/1.6.x` is the current development branch.
+ * Development branch: Branch `development` is the current development branch.
  * Prebuilt-executables: Binaries are generated automatically minutes after the development branch is updated, you can find them at: https://github.com/vexorian/dizquetv/releases/tag/development-binaries.
  * Docker hub: `vexorian/dizquetv:development` (for automatic updates)
 
+# Patches
+
+Bug fixes for the stable release are submitted to the `patch` branch. The fixes in this branch are eventually added to `development` and new stable releases are also released from this branch.
