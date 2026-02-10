@@ -83,7 +83,6 @@ These are frequent "How can I do XXXX kind of channel?" questions that arise.
 
 * Channel logo repositories
 
-  * https://pogo-online.com/dtv_assets/
   * https://github.com/binarygeek119/dizquetv-open-channel-logos
 
 * Web UI themes
